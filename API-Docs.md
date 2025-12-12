@@ -235,3 +235,9 @@ FastAPI endpoints from `app/api/routes.py`, documented in a Swagger-like layout 
 - Data access: `DataLoader` (`app/core/data_loader.py`) for zarr datasets (local or GCS) with model-specific defaults.
 - Visualization: `CerroraVisualizer`, `CerroraVisualizer_graphcast`, `GraphCastVisualizer`, `ExperimentalVisualizer` write plots under `IMAGE_OUTPUT_DIR`.
 - Utilities: `process_url`, `filter_images`, `fetch_valid_times`, `fetch_temp_wind_data`, `fetch_geo_data`, `fetch_sea_level_data`, `temp_compare`, `country_details_loader`, etc.
+
+
+## TODO
+detailed documentation of the config file.
+access to hugging face for cerebra link to the github repo for details.... 
+https://github.com/HPI-DeepLearning/Cerrora
