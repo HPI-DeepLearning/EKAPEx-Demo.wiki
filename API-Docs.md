@@ -7,7 +7,7 @@ FastAPI endpoints from `app/api/routes.py`, documented in a Swagger-like layout 
 
 ## Conventions
 
-- `model_type`: `"graphcast"`, `"cerrora"`, `"experimental"`.
+- `model_type`: `"graphcast"`, `"cerrora"`.
 - `base_time`, `validTime` values: Unix timestamps (seconds).
 - Image URLs are relative to `settings.BASE_URL` and saved under `settings.IMAGE_OUTPUT_DIR/{model}/{variable}/`.
 
